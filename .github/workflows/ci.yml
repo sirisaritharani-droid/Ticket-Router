@@ -80,7 +80,7 @@ jobs:
     needs:
       - backend-ci
       - frontend-ci
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    if: false
 
     steps:
       - name: Checkout repository
